@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Ajit Holla Someshwar Story - Static Archive
 
 This is a static archive of the Lives Told story page for Ajit Holla Someshwar, preserved for future reference.
@@ -56,3 +57,6 @@ Original page: https://livestold.com/story/ajit-holla-someshwar-50/
 
 This archive was created on [current date] to preserve the content and layout of the original page.
 
+=======
+# ajit-holla-someshwar
+>>>>>>> c62f94faece9e1169d83289506c65d3a0d651d27
